@@ -801,7 +801,7 @@ ul, ol { list-style: none; }
 
 /* ================= PLANS (suscripción) ================= */
 .plans-sub { color: var(--ink-deep, #193026); opacity: .75; max-width: 640px; margin: 20px auto 42px; text-align: center; }
-.plans-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+.plans-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 320px)); justify-content: center; gap: 20px; align-items: stretch; }
 .plan-card { position: relative; display: flex; flex-direction: column; gap: 10px; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px 24px; transition: transform .25s ease, box-shadow .25s ease; }
 .plan-card:hover { transform: translateY(-6px); box-shadow: 0 14px 34px rgba(10, 34, 26, .12); }
 .plan-card.plan-featured { border: 2px solid var(--accent-ink); }
